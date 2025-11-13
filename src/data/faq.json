@@ -1,0 +1,30 @@
+[
+  {
+    "question": "Comment puis-je postuler à une offre d'emploi?",
+    "answer": "Pour postuler, allez sur la page de l'offre qui vous intéresse et cliquez sur le bouton 'Postuler maintenant'. Nous vous guiderons à travers les étapes."
+  },
+  {
+    "question": "Quels types d'emplois sont disponibles sur KaziConnect?",
+    "answer": "Nous listons une grande variété d'emplois dans le secteur de la technologie, y compris des postes en développement logiciel, design UI/UX, gestion de produit, et analyse de données."
+  },
+  {
+    "question": "Dois-je créer un compte pour postuler?",
+    "answer": "Oui, la création d'un compte est nécessaire. Cela vous permet de suivre vos candidatures et de gérer votre profil professionnel pour de futures opportunités."
+  },
+  {
+    "question": "Comment puis-je contacter le support client?",
+    "answer": "Vous pouvez nous contacter via la page 'Contact' ou en nous envoyant un email à support@kaziconnect.com. Notre équipe est disponible 24/7."
+  },
+  {
+    "question": "KaziConnect est-il gratuit?",
+    "answer": "Oui, l'utilisation de KaziConnect est entièrement gratuite pour les chercheurs d'emploi. Créez votre profil et commencez à postuler dès aujourd'hui!"
+  },
+  {
+    "question": "Comment puis-je mettre à jour mon profil?",
+    "answer": "Vous pouvez mettre à jour votre profil à tout moment en accédant à la page 'Mon Profil' après vous être connecté. La fonctionnalité de mise à jour sera bientôt disponible."
+  },
+  {
+    "question": "Où se trouvent les entreprises qui recrutent?",
+    "answer": "Nous collaborons avec des entreprises de toute l'Afrique, avec une concentration dans les hubs technologiques majeurs comme Lagos, Nairobi, Le Cap, et Dakar."
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "greetings": {
+    "keywords": ["bonjour", "salut", "yo", "hey"],
+    "answer": "Bonjour ! Je suis KaziBot, votre assistant de recherche d\"emploi. Comment puis-je vous aider aujourd\"hui ?"
+  },
+  "how_to_search": {
+    "keywords": ["comment", "rechercher", "trouver", "emploi", "offre"],
+    "answer": "Pour trouver un emploi, utilisez la barre de recherche sur la page \"Rechercher Offres\". Vous pouvez filtrer par titre, entreprise ou lieu."
+  },
+  "about": {
+    "keywords": ["propos", "qui", "kaziconnect"],
+    "answer": "KaziConnect est une plateforme qui connecte les talents africains avec des opportunités d\"emploi sur le continent. Notre mission est de faciliter votre recherche d\"emploi."
+  },
+  "company_space": {
+    "keywords": ["entreprise", "recruteur", "poster", "publier"],
+    "answer": "Si vous êtes un recruteur, vous pouvez visiter notre \"Espace Entreprise\" pour en savoir plus sur la publication d\"offres d\"emploi."
+  },
+  "help": {
+    "keywords": ["aide", "support", "contact"],
+    "answer": "Si vous avez besoin d\"aide, vous pouvez nous contacter à l\"adresse support@kaziconnect.dummy.com. Je suis également là pour répondre à vos questions."
+  },
+  "default": {
+    "answer": "Je ne suis pas sûr de comprendre. Pourriez-vous reformuler votre question ? Vous pouvez me demander comment rechercher un emploi, qui nous sommes, ou comment contacter le support."
+  }
+}
